@@ -34,7 +34,7 @@ This playbook exists to make that mindset explicit. It documents the principles,
 
 Product-minded engineering means the work extends beyond code and execution. We seek the why behind what we build. We want to understand which problem we are solving, why it matters, and why now. That context is not optional. It is part of the job, and a core source of motivation. Product-minded engineers actively participate in problem framing, ask questions early, and help the team get sharper on the real problem before jumping to solutions.
 
-It also means staying close to the business. We try to understand our customers, how they operate, the market we are in, and the trade-offs the company is making. We participate in brainstorms and product discussions, because product context is not owned only by Product or leadership. We use that context to suggest simpler solutions, challenge unnecessary complexity, and make better decisions.
+It also means staying close to the business. Understanding how our customers operate, what is happening in the market, and which trade-offs the company is making gives engineers the context to contribute beyond implementation. We bring that perspective into brainstorms and product discussions, using it to suggest simpler solutions, challenge unnecessary complexity, and make better decisions together.
 
 It also means the work is not done when the code is merged. A product is only delivered when it reaches customers and we learn whether it actually solved the problem. A well-designed system or a clean data pipeline is not enough on its own if nobody uses what we built or if it fails to create value. That is why we care about adoption, feedback, data, and outcomes, and why we treat learning from launch as part of the job.
 
@@ -54,7 +54,7 @@ Product-minded engineering keeps engineers in builder mode. When people have con
 
 ## 4. When to use this playbook
 
-This playbook is not a step-by-step guide for how our process works. It is intentionally process-agnostic. It is a guide for how we want engineers to think, behave, and stay motivated at Superfiliate. We expect every new engineer to read it at least once, and we believe it is useful for anyone in Engineering or Product who wants to understand the mindset behind how we operate.
+This playbook is a guide for how we want engineers to think, behave, and stay motivated at Superfiliate. We expect every new engineer to read it at least once, and we believe it is useful for anyone in Engineering or Product who wants to understand the mindset behind how we operate.
 
 It is most useful in moments that require alignment and judgment: when someone is joining the team, when a new project is starting, when trade-offs need to be made, or when a team feels like it is drifting into execution without enough context. In those moments, this playbook helps bring the conversation back to the same foundation: customer value, ownership, speed of learning, and high engineering standards.
 
@@ -72,7 +72,7 @@ An engineer reaches their full impact when they are deeply involved in the probl
 
 When we skip this and jump straight into implementation, we can add debt, lock ourselves into the wrong constraints, or miss the real problem entirely. We have seen this happen, and we have also seen the difference it makes when engineers invest early in understanding. In early 2026, Nicholas and Morgana were working on a difficult billing project that needed to support two providers in a part of the product that already had significant technical debt. Instead of jumping straight into implementation, they interviewed key stakeholders across Sales and Customer Success to understand the real pain points in the current billing model. That work helped them see a better path: a new billing architecture for new customers, keeping the old one as legacy. A better technical plan became possible because they invested early in understanding the real problem.
 
-The same happened in the first Meta Ads projects. Leo and Ale were entering a completely new domain, with little internal knowledge and a challenging external API. They did not limit the work to technical exploration. They talked to ad buyers and marketers, including people outside the company, and studied competitor products to understand how those users actually work and how the APIs were being used in practice. This kind of research is one of the clearest ways engineers go above and beyond. It brings us closer to the problem, increases our ownership, and improves the quality of what we build. In this case, it gave them much better domain understanding, helped them navigate API limitations, and played an important role in us shipping a full Meta Ads suite with real ownership over the feature.
+The same happened in the first Meta Ads projects. Leo and Ale were entering a completely new domain, with little internal knowledge and a challenging external API. They did not limit the work to technical exploration. They talked to ad buyers and marketers, including people outside the company, and studied competitor products to understand how those users actually work and how the APIs were being used in practice. This kind of research is what we expect product-minded engineers to do when entering an unfamiliar domain. It brings us closer to the problem, increases our ownership, and improves the quality of what we build. In this case, it gave them much better domain understanding, helped them navigate API limitations, and played an important role in us shipping a full Meta Ads suite with real ownership over the feature.
 
 Once we understand the problem, a good habit is to look for the simplest version of a valuable solution. The goal is not to overthink the implementation. It is to focus on the smallest thing that can create meaningful value and teach us something. Quick prototypes are great tools here, because they help us validate direction with stakeholders and designers before we go too far. Breaking the work into smaller deliverables and weekly goals helps for the same reason: it gives the team visibility, creates a real sense of progress, and makes it easier to learn and adjust early.
 
@@ -84,15 +84,15 @@ Finally, before we build, we align on what success looks like. Our team is data-
 
 During execution, the goal is to ship the agreed solution to the customer without losing sight of the problem behind it. Product-minded engineers do not disappear into implementation and follow the original plan without reassessing. They keep solving the problem in real time. As reality gets clearer, new constraints appear, trade-offs change, and some decisions need to be made before a full alignment loop can happen. This is where ownership matters the most.
 
-One important part of this is proactive communication. It means sharing the information that helps the team stay aligned: what changed, what is blocked, which trade-offs are being made, and where a decision may need support from others. Our culture already says this clearly: say it like you mean it. That means being honest, direct, and timely about what matters. If scope is drifting, if priorities changed, if something feels off, or if a decision needs support, we say it early. We do this with empathy and good intent, but we do not let vague communication create silent misalignment.
+One important part of this is proactive communication. It means sharing the information that helps the team stay aligned: what changed, what is blocked, which trade-offs are being made, and where a decision may need support from others. Our culture already says this clearly: say it like you mean it. That means being honest, direct, and timely about what matters. If scope is drifting, if priorities changed, if something feels off, or if a decision needs support, we say it early. We do this with empathy and good intent, but we do not let vague communication create silent misalignment. In practice, everyone is expected to raise risks and problems publicly with the squad, either during a meeting or asynchronously in the squad Slack channel, so we can build shared context and resolve them together.
 
 At the same time, we protect focus time. We are engineers, and execution is still mostly technical work. We need uninterrupted time to think, build, test, and ship well. That is why we keep our communication intentional, keep only the meetings that are truly useful, and protect enough deep-work time for real execution.
 
 When ownership is high, engineers can use their judgment on behalf of the project. We saw this clearly in Communications. Carol and Salomao had already been involved in discovery and execution for multiple iterations, so when the PM and the designer were away for a few weeks, the squad did not stall. Carol designed the approach she believed was right for some features, Salomao already had a clear vision of what the sprint needed to achieve, and the team kept moving. When Dani came back, they aligned on what could be improved and refined it together. That speed was only possible because the engineers had enough context and enough ownership to make good decisions without waiting for every handoff.
 
-We ship in slices. Breaking work into smaller deliverables creates checkpoints for the team to stop and ask again: are we still working on the most important thing right now? This matters because it is easy to get pulled into the unknown and lose track of what the project actually needs. Shipping in slices limits how far we can drift, helps us review progress earlier, and gives us more chances to adjust before too much time is spent in the wrong direction.
+We ship progressively. Breaking work into smaller deliverables creates checkpoints for the team to stop and ask again: are we still working on the most important thing right now? This matters because it is easy to get pulled into the unknown and lose track of what the project actually needs. Shipping progressively limits how far we can drift, helps us review progress earlier, and gives us more chances to adjust before too much time is spent in the wrong direction.
 
-One of the reasons we ship in slices is to expose bad plans early. Rework is not always bad, but there are two very different kinds of it. One comes from misalignment: we say we are building something, but the team is not actually aligned on what it should do or why it matters. We ship it, it misses the value, and everyone gets frustrated. This is the kind of rework we want to avoid, and the right answer is usually to stop, realign, and change the plan early. The other kind of rework comes from learning. The team is aligned, we make a deliberate bet, we ship something, and we learn that it does not solve the problem as well as we expected. That is acceptable. That is how learning works. Reworking after a real hypothesis is very different from reworking because of avoidable misalignment.
+One of the reasons we ship progressively is to expose bad plans early. Rework is not always bad, but there are two very different kinds of it. One comes from misalignment: we say we are building something, but the team is not actually aligned on what it should do or why it matters. We ship it, it misses the value, and everyone gets frustrated. This is the kind of rework we want to avoid, and the right answer is usually to stop, realign, and change the plan early. The other kind of rework comes from learning. The team is aligned, we make a deliberate bet, we ship something, and we learn that it does not solve the problem as well as we expected. That is acceptable. That is how learning works. Reworking after a real hypothesis is very different from reworking because of avoidable misalignment.
 
 During execution, quality still matters. We do not drop the engineering bar. Testing, observability, maintainability, and clear code are part of the standard, because they are what keep the codebase flexible enough for us to add, remove, and change things quickly. We do not over-optimize for performance or complexity before it is necessary, but we also do not treat quality as optional. The goal is to keep raising the standards of the codebase so we can preserve future speed while solving the customer problem in front of us.
 
@@ -102,7 +102,7 @@ After launch, the work is not done. Launch is the beginning of learning.
 
 When we say launch, we do not necessarily mean a public marketing launch. For Product and Engineering, something is launched as soon as customers can use it for real. That is when the product meets reality and we can start learning from actual behavior, not assumptions.
 
-We try to start that learning as early as possible. We do not wait for the sprint to end if a slice is already good enough to be tested. Internal stakeholders and market experts can help us get signal faster, but customers are still the source of truth. They are the ones who tell us whether we actually created value.
+We try to start that learning as early as possible. We do not wait for the sprint to end if an increment is already good enough to be tested. Internal stakeholders and market experts can help us get signal faster, but customers are still the source of truth. They are the ones who tell us whether we actually created value.
 
 This is where being data-driven becomes concrete. We want instrumentation, dashboards, usage metrics, performance signals, bug reports, and direct feedback loops that show us what is really happening. Fernanda's work on Product Instrumentation is a good example of this mindset: map the right events early so new projects can be measured from the start. Squads building Metabase dashboards to understand adoption and usage patterns are another.
 
@@ -116,6 +116,8 @@ Ownership is one of the most important parts of making product-minded engineerin
 
 Clear ownership helps the squad move faster because people know who to defer to for decisions, who should be consulted, and who is accountable for moving each part of the work forward. It reduces ambiguity, prevents unnecessary approval loops, and makes it easier to keep momentum without losing quality or alignment.
 
+High ownership also requires the right environment. The company is responsible for giving engineers access to customer and business context, clear priorities and decision boundaries, time to discover and validate, useful feedback loops, and the psychological safety to question plans and raise risks publicly. We cannot ask engineers to own outcomes without giving them the context and room to influence those outcomes.
+
 ### Engineers
 
 Engineers are the role with the strongest ownership over building the agreed scope. They are not only ticket-takers or implementers; they are expected to understand the problem, participate in shaping the solution, ask questions, challenge assumptions, and stay connected to the customer outcome.
@@ -126,20 +128,21 @@ Engineers are expected to:
 
 - Understand the why behind the work before building.
 - Participate in problem framing, trade-off discussions, and scope decisions.
+- Take high ownership of progress, delivery, and the customer outcome.
 - Build the agreed scope with quality, maintainability, observability, and performance in mind.
-- Communicate blockers, risks, and changes early.
+- Overcommunicate context, blockers, risks, decisions, and changes so the squad can act early.
 - Ask for clarification when requirements, UX, or success criteria are unclear.
 - Help validate the work after launch through bugs, usage, feedback, and data.
 
 ### Squad Leaders
 
-The Squad Leader is an engineer with broader ownership over the squad's delivery. They lead execution from inside the work, not from above it. This role combines technical execution, product context, communication, and lightweight project management.
+The Squad Leader is an engineer with broader ownership over what the squad is shipping. They do not necessarily lead every part of execution, but they help the squad maintain clarity and momentum around the outcome. This role combines hands-on technical execution, product context, communication, and lightweight project management.
 
-The Squad Leader helps the squad move from scope to shipped product. They stay hands-on, help break down the work, write or refine stories, coordinate QA, communicate progress, and make sure Product and Design are aligned before release.
+The Squad Leader helps the squad move from scope to shipped product. They get their hands dirty and build alongside the team, help break down the work, write or refine stories, coordinate QA, communicate progress, and make sure Product and Design are aligned before release.
 
 Squad Leaders are expected to:
 
-- Lead execution while staying close to the code.
+- Carry broader ownership over what the squad is shipping while contributing directly to implementation.
 - Help break scope into clear, shippable pieces.
 - Pair with engineers and unblock day-to-day implementation.
 - Keep Product and Design informed about progress, trade-offs, QA, and release timing.
@@ -310,7 +313,7 @@ These anti-patterns are not here to blame people. They are signals. When we noti
 - The team keeps polishing even when no new learning is happening.
 - Code quality becomes confused with completeness.
 - The solution grows beyond what is needed to learn.
-- Momentum is lost because the slice is too large.
+- Momentum is lost because the first increment is too large.
 
 ### Calling it done when the code ships
 
@@ -327,9 +330,9 @@ When engineers understand the customer, the business, the product, and the techn
 
 This is especially important in the era of AI.
 
-As AI and agents make coding execution way faster than it used to be, the bottleneck shifts. The hardest part is less often "can we build this?" and more often "what would really solve this for the customer?", "should we build this?", "what is the simplest useful version?", "what trade-off are we making?", and "how will we know if it worked?"
+As AI and agents make coding execution way faster than it used to be, the bottleneck shifts. The hardest part is less often "can we build this?" and more often "what would really solve this for the customer?", "should we build this?", "what is the simplest useful version?", "what trade-off are we making?", and "how will we know if it worked?" This new leverage also lets us be more ambitious: we can take on valuable problems that were previously too expensive, too complex, or too slow to solve.
 
-That means human attention becomes even more valuable. The key is knowing how to use AI to amplify our human inference, not replace it. Strong understanding of the product, the market, and the customer, combined with fast and iterative execution, is what will make the difference. AI can help us write, explore, refactor, test, and ship faster. But it does not replace the need for people who understand customers deeply, care about outcomes, and know how to direct that speed toward the right work.
+That means human attention becomes even more valuable. The key is knowing how to use AI to amplify human judgment, not replace it. Strong understanding of the product, the market, and the customer, combined with fast and iterative execution, is what will make the difference. AI can help us write, explore, refactor, test, and ship faster. It can expand what we believe is possible. But it does not replace the need for people who understand customers deeply, care about outcomes, and know how to direct that speed toward the right work.
 
 This is the recipe we want to keep strengthening at Superfiliate: high-context people, using powerful tools, solving real customer problems with ownership and taste.
 
